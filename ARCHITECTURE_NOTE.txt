@@ -1,0 +1,7 @@
+Kept it demo-first and easy to follow (and intentionally simple due to the 10–20 min timebox): models, loader, rail UI, and coordinator are split into small files.
+
+DemoModeLoader decodes the JSON shape you provided (inline string for speed); later it can be replaced with a real data fetch without changing the UI.
+
+Navigation uses a typed Route and a minimal coordinator that owns the NavigationStack path.
+
+Layout uses a few spacing/sizing tokens (8/12/16) to stay consistent, and the project compiles in Xcode 15+.
